@@ -72,7 +72,7 @@ module cla_8bit_tb;
         $display("Total Tests : %0d", pass_count + fail_count);
         $display("Passed      : %0d", pass_count);
         $display("Failed      : %0d", fail_count);
-        $display("==============================/n");
+        $display("==============================\n");
         
         $finish;
     end
